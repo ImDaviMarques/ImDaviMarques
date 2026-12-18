@@ -12,7 +12,7 @@
 <!-- ANIMATED TYPING SUBTITLE -->
 <a href="https://github.com/ImDaviMarques">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=2DD4BF&center=true&vCenter=true&width=720&lines=Mobile+Development+with+Flutter+%26+Dart;Process+Automation+(RPA)+%26+Financial+Tech;Desenvolvedor+Mobile%2C+Automa%C3%A7%C3%A3o+(RPA)+%26+Dados;Information+Systems+%E2%80%A2+Sistemas+de+Informa%C3%A7%C3%A3o"
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=2DD4BF&center=true&vCenter=true&width=760&lines=Mobile+%26+Full-Stack+Developer+(Flutter+%E2%80%A2+TypeScript+%E2%80%A2+Python);Process+Automation+(RPA)%2C+AI+Assistants+%26+Financial+Tech;Desenvolvedor+Mobile%2C+Web%2C+Automa%C3%A7%C3%A3o+(RPA)+%26+Dados;Information+Systems+%E2%80%A2+Sistemas+de+Informa%C3%A7%C3%A3o"
     alt="Typing SVG"
   />
 </a>
@@ -42,21 +42,21 @@
     <td width="50%" valign="top">
       <h3>🇺🇸 About Me</h3>
       <ul>
-        <li>🎓 <strong>Information Systems</strong> background with a strong focus on solving real-world business problems.</li>
-        <li>📱 Building fast, cross-platform mobile applications with <strong>Flutter &amp; Dart</strong>.</li>
-        <li>🤖 Designing <strong>RPA &amp; workflow automations</strong> that eliminate repetitive manual tasks.</li>
-        <li>💹 Passionate about <strong>Finance</strong>, data integrity, and scalable digital products.</li>
-        <li>☁️ Hands-on with <strong>SQL, Firebase &amp; Docker</strong> for reliable end-to-end delivery.</li>
+        <li>🎓 <strong>Information Systems</strong> background focused on solving real-world operational and product challenges.</li>
+        <li>📱 Building cross-platform mobile &amp; web apps with <strong>Flutter, Dart, Next.js &amp; TypeScript</strong>.</li>
+        <li>🤖 Engineering <strong>RPA agents, Python/FastAPI backends</strong>, and knowledge retrieval tools.</li>
+        <li>💹 Passionate about <strong>Finance</strong>, data integrity, and scalable product architectures.</li>
+        <li>☁️ Hands-on with <strong>SQL (PostgreSQL / Oracle), Firebase &amp; Docker</strong> for end-to-end delivery.</li>
       </ul>
     </td>
     <td width="50%" valign="top">
       <h3>🇧🇷 Sobre Mim</h3>
       <ul>
-        <li>🎓 Formação em <strong>Sistemas de Informação</strong> com foco em resolver problemas reais de negócio.</li>
-        <li>📱 Desenvolvimento de aplicativos mobile modernos e multiplataforma com <strong>Flutter &amp; Dart</strong>.</li>
-        <li>🤖 Criação de <strong>automações (RPA) e integrações</strong> que otimizam processos e rotinas operacionais.</li>
-        <li>💹 Apaixonado por <strong>Finanças</strong>, soluções orientadas a dados e produtos digitais escaláveis.</li>
-        <li>☁️ Experiência prática com <strong>SQL, Firebase &amp; Docker</strong> para entregas completas ponta a ponta.</li>
+        <li>🎓 Formação em <strong>Sistemas de Informação</strong> com foco em resolver desafios reais de produto e operação.</li>
+        <li>📱 Criação de apps mobile e plataformas web com <strong>Flutter, Dart, Next.js &amp; TypeScript</strong>.</li>
+        <li>🤖 Desenvolvimento de <strong>agentes de RPA, APIs em Python/FastAPI</strong> e assistentes inteligentes.</li>
+        <li>💹 Apaixonado por <strong>Finanças</strong>, integridade de dados e arquiteturas escaláveis.</li>
+        <li>☁️ Experiência prática com <strong>SQL (PostgreSQL / Oracle), Firebase &amp; Docker</strong> ponta a ponta.</li>
       </ul>
     </td>
   </tr>
@@ -102,9 +102,9 @@
   <br />
 
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=flutter,dart,firebase,postgres,mysql,sqlite,docker,git,github,githubactions,vscode,androidstudio&theme=dark&perline=6" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=flutter,dart,firebase,postgres,mysql,sqlite,docker,git,github,githubactions,vscode,androidstudio&theme=light&perline=6" />
-    <img alt="Tech Stack Icons" src="https://skillicons.dev/icons?i=flutter,dart,firebase,postgres,mysql,sqlite,docker,git,github,githubactions,vscode,androidstudio&theme=dark&perline=6" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=flutter,dart,ts,nextjs,nodejs,py,fastapi,firebase,postgres,mysql,docker,git,githubactions,vscode&theme=dark&perline=7" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=flutter,dart,ts,nextjs,nodejs,py,fastapi,firebase,postgres,mysql,docker,git,githubactions,vscode&theme=light&perline=7" />
+    <img alt="Tech Stack Icons" src="https://skillicons.dev/icons?i=flutter,dart,ts,nextjs,nodejs,py,fastapi,firebase,postgres,mysql,docker,git,githubactions,vscode&theme=dark&perline=7" />
   </picture>
 
   <br /><br />
@@ -112,14 +112,70 @@
   <p>
     <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
     <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart" />
+    <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+    <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+    <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+    <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
     <img src="https://img.shields.io/badge/RPA_%26_Automation-10B981?style=flat-square&logo=robotframework&logoColor=white" alt="RPA" />
-    <img src="https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
+    <img src="https://img.shields.io/badge/SQL_%26_Oracle-336791?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
     <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase" />
     <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-    <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-    <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
   </p>
 </div>
+
+---
+
+<!-- FEATURED PROJECTS SHOWCASE -->
+<h3 align="center">🚀 Featured Projects &nbsp;•&nbsp; Projetos em Destaque (Case Studies)</h3>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>💸 <a href="https://github.com/ImDaviMarques/soma-finance-showcase">SOMA ($OMA) — Smart Personal Finance</a></h4>
+      <p>
+        <code>Flutter</code> <code>Dart</code> <code>Firebase</code> <code>Stripe</code> <code>AI Assistant</code><br /><br />
+        <strong>EN:</strong> Cross-platform personal finance app (iOS, Android &amp; Web) with savings vaults, PDF reports, biometric auth &amp; AI chatbot.<br />
+        <strong>PT:</strong> App multiplataforma de gestão financeira com cofrinhos, relatórios em PDF, biometria/Face ID e assistente com IA.
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🦆 <a href="https://github.com/ImDaviMarques/duckpop-nfc-showcase">Duck Pop — Phygital 3D &amp; NFC Platform</a></h4>
+      <p>
+        <code>Next.js</code> <code>TypeScript</code> <code>Flutter</code> <code>NFC</code> <code>3D Viewer</code><br /><br />
+        <strong>EN:</strong> Physical 3D collectibles linked via embedded NFC tags to verified digital ownership, interactive 3D viewer &amp; collector shelf.<br />
+        <strong>PT:</strong> Colecionáveis 3D físicos autenticados via chip NFC com visualizador 3D interativo, estante digital e loja.
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🤖 <a href="https://github.com/ImDaviMarques/afilibot-rpa-showcase">AfiliBot — SaaS &amp; Desktop RPA Agent</a></h4>
+      <p>
+        <code>TypeScript</code> <code>Next.js</code> <code>Node.js</code> <code>Desktop RPA</code> <code>Firebase</code><br /><br />
+        <strong>EN:</strong> Cloud licensing control panel paired with a local Windows/macOS RPA executable for sequential channel broadcast automation.<br />
+        <strong>PT:</strong> Painel SaaS de licenciamento integrado a um agente RPA desktop local (Windows/macOS) com fila sequencial de disparos.
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🧠 <a href="https://github.com/ImDaviMarques/sapia-rag-showcase">SAPIA Assist — Offline Rule Assistant</a></h4>
+      <p>
+        <code>Python</code> <code>FastAPI</code> <code>TF-IDF NLP</code> <code>Docker</code><br /><br />
+        <strong>EN:</strong> Self-hosted enterprise rule &amp; compliance assistant running 100% offline with local TF-IDF retrieval and continuous reindexing.<br />
+        <strong>PT:</strong> Assistente corporativo on-premise de consulta a regras com busca vetorial TF-IDF local, aprendizado contínuo e Docker.
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h4>🎓 <a href="https://github.com/ImDaviMarques/uniacademy-lms-showcase">UniAcademy — Corporate Training &amp; Compliance LMS</a></h4>
+      <p>
+        <code>Flutter</code> <code>Dart</code> <code>Python API</code> <code>Oracle SQL &amp; PL/SQL</code> <code>Docker &amp; Nginx</code><br /><br />
+        <strong>EN:</strong> Enterprise LMS with hierarchical RBAC (<code>admin</code> / <code>director</code> / <code>employee</code>), mandatory content engagement verification, and anti-cheating randomized assessments.<br />
+        <strong>PT:</strong> Plataforma corporativa de treinamentos e compliance com controle hierárquico de acesso, trava de engajamento mínimo e motor de quiz com sorteio anti-cola.
+      </p>
+    </td>
+  </tr>
+</table>
 
 ---
 
