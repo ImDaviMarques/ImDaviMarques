@@ -1,4 +1,4 @@
-name: Generate Contribution Snake
+name: Generate Profile Visuals (Snake & Analytics)
 
 on:
   schedule:
@@ -17,6 +17,15 @@ jobs:
       contents: write
 
     steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate real-time GitHub Analytics SVGs (light & dark)
+        run: python3 .github/scripts/generate_stats.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY_OWNER: ${{ github.repository_owner }}
+
       - name: Generate github-snake.svg (light & dark)
         uses: Platane/snk/svg-only@v3
         with:
@@ -25,7 +34,7 @@ jobs:
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark
 
-      - name: Push snake SVGs to output branch
+      - name: Push all generated SVGs to output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output

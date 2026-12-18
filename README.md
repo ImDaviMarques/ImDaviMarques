@@ -102,9 +102,9 @@
   <br />
 
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=flutter,dart,ts,nextjs,nodejs,py,fastapi,firebase,postgres,mysql,docker,git,githubactions,vscode&theme=dark&perline=7" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=flutter,dart,ts,nextjs,nodejs,py,fastapi,firebase,postgres,mysql,docker,git,githubactions,vscode&theme=light&perline=7" />
-    <img alt="Tech Stack Icons" src="https://skillicons.dev/icons?i=flutter,dart,ts,nextjs,nodejs,py,fastapi,firebase,postgres,mysql,docker,git,githubactions,vscode&theme=dark&perline=7" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=flutter%2Cdart%2Cts%2Cnextjs%2Cnodejs%2Cpy%2Cfastapi%2Cfirebase%2Cpostgres%2Cmysql%2Cdocker%2Cgit%2Cgithubactions%2Cvscode&amp;theme=dark&amp;perline=7" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=flutter%2Cdart%2Cts%2Cnextjs%2Cnodejs%2Cpy%2Cfastapi%2Cfirebase%2Cpostgres%2Cmysql%2Cdocker%2Cgit%2Cgithubactions%2Cvscode&amp;theme=light&amp;perline=7" />
+    <img alt="Tech Stack Icons" src="https://skillicons.dev/icons?i=flutter%2Cdart%2Cts%2Cnextjs%2Cnodejs%2Cpy%2Cfastapi%2Cfirebase%2Cpostgres%2Cmysql%2Cdocker%2Cgit%2Cgithubactions%2Cvscode&amp;theme=dark&amp;perline=7" />
   </picture>
 
   <br /><br />
@@ -183,28 +183,10 @@
 <div align="center">
   <h3>📊 GitHub Analytics &nbsp;•&nbsp; Estatísticas &amp; Atividade</h3>
 
-  <br />
-
-  <!-- Activity Overview Card -->
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ImDaviMarques&theme=github_dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ImDaviMarques&theme=github" />
-    <img alt="GitHub Profile Details" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ImDaviMarques&theme=github_dark" width="98%" />
-  </picture>
-
-  <br /><br />
-
-  <!-- Streak + Languages Side by Side -->
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=ImDaviMarques&theme=github-dark-blue&hide_border=true&border_radius=10" />
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=ImDaviMarques&theme=default&hide_border=true&border_radius=10" />
-    <img alt="GitHub Streak" src="https://streak-stats.demolab.com?user=ImDaviMarques&theme=github-dark-blue&hide_border=true&border_radius=10" height="175" />
-  </picture>
-  &nbsp;
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ImDaviMarques&theme=github_dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ImDaviMarques&theme=github" />
-    <img alt="Top Languages" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ImDaviMarques&theme=github_dark" height="175" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ImDaviMarques/ImDaviMarques/output/analytics-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ImDaviMarques/ImDaviMarques/output/analytics-light.svg" />
+    <img alt="GitHub Analytics Dashboard" src="https://raw.githubusercontent.com/ImDaviMarques/ImDaviMarques/output/analytics-dark.svg" width="100%" />
   </picture>
 </div>
 
