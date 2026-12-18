@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 280" width="100%" height="280" role="img" aria-label="Davi Marques - Information Systems, Mobile &amp; Automation Developer">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117" />
+      <stop offset="50%" stop-color="#111927" />
+      <stop offset="100%" stop-color="#0b1d26" />
+    </linearGradient>
+
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#2dd4bf" />
+      <stop offset="100%" stop-color="#34d399" />
+    </linearGradient>
+
+    <radialGradient id="glowLeft" cx="15%" cy="20%" r="45%">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="glowRight" cx="85%" cy="80%" r="50%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.20" />
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0" />
+    </radialGradient>
+
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#30363d" stroke-width="0.6" stroke-opacity="0.45" />
+    </pattern>
+
+    <style>
+      .title {
+        font: 800 44px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        fill: #f0f6fc;
+        letter-spacing: -0.8px;
+      }
+      .subtitle {
+        font: 600 18px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        fill: url(#accentGrad);
+        letter-spacing: 0.4px;
+      }
+      .pillars {
+        font: 500 14px 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+        fill: #8b949e;
+      }
+      .badge-text {
+        font: 600 12px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        fill: #34d399;
+        letter-spacing: 0.6px;
+      }
+      .code-deco {
+        font: 500 13px 'SFMono-Regular', Consolas, monospace;
+        fill: #6e7681;
+      }
+      .code-key { fill: #79c0ff; }
+      .code-str { fill: #a5d6ff; }
+      .code-acc { fill: #56d364; }
+      .pulse {
+        animation: pulseAnim 2.4s ease-in-out infinite;
+      }
+      .float-card {
+        animation: floatAnim 5s ease-in-out infinite;
+      }
+      @keyframes pulseAnim {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      @keyframes floatAnim {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-6px); }
+      }
+    </style>
+  </defs>
+
+  <!-- Outer Card -->
+  <rect width="1000" height="280" rx="18" fill="url(#bgGrad)" />
+  <rect width="1000" height="280" rx="18" fill="url(#grid)" />
+  <rect width="1000" height="280" rx="18" fill="url(#glowLeft)" />
+  <rect width="1000" height="280" rx="18" fill="url(#glowRight)" />
+  <rect x="0.75" y="0.75" width="998.5" height="278.5" rx="17.25" fill="none" stroke="#30363d" stroke-width="1.5" />
+
+  <!-- Top Accent Line -->
+  <rect x="56" y="0" width="180" height="3" rx="1.5" fill="url(#accentGrad)" />
+
+  <!-- Status Pill -->
+  <g transform="translate(56, 42)">
+    <rect width="268" height="28" rx="14" fill="#0f2922" stroke="#10b981" stroke-opacity="0.45" stroke-width="1" />
+    <circle cx="16" cy="14" r="4.5" fill="#34d399" class="pulse" />
+    <text x="29" y="18.5" class="badge-text">OPEN TO PROJECTS &amp; COLLABORATION</text>
+  </g>
+
+  <!-- Main Heading & Bio -->
+  <text x="56" y="128" class="title">Davi Marques</text>
+  <text x="56" y="162" class="subtitle">Information Systems  •  Mobile, RPA &amp; Finance Tech</text>
+  <text x="56" y="198" class="pillars">Flutter  ·  Dart  ·  Automation (RPA)  ·  SQL  ·  Firebase  ·  Docker</text>
+
+  <!-- Bottom Bilingual Tagline -->
+  <text x="56" y="236" class="pillars" fill="#6e7681" font-size="12.5">
+    Building smart mobile apps &amp; automated workflows  |  Criando apps mobile &amp; automações inteligentes
+  </text>
+
+  <!-- Right Floating Code Terminal Card -->
+  <g class="float-card">
+    <g transform="translate(640, 48)">
+      <rect width="308" height="184" rx="12" fill="#161b22" fill-opacity="0.92" stroke="#30363d" stroke-width="1.2" />
+      <!-- Window Controls -->
+      <circle cx="20" cy="18" r="5" fill="#ff5f56" />
+      <circle cx="36" cy="18" r="5" fill="#ffbd2e" />
+      <circle cx="52" cy="18" r="5" fill="#27c93f" />
+      <text x="115" y="22" class="code-deco" font-size="11">davi_profile.dart</text>
+      <line x1="0" y1="34" x2="308" y2="34" stroke="#30363d" stroke-width="1" />
+
+      <!-- Code Content -->
+      <text x="18" y="58" class="code-deco"><tspan fill="#ff7b72">class</tspan> <tspan class="code-key">DaviMarques</tspan> {</text>
+      <text x="32" y="80" class="code-deco"><tspan class="code-key">final</tspan> role = <tspan class="code-str">'Mobile &amp; RPA Dev'</tspan>;</text>
+      <text x="32" y="102" class="code-deco"><tspan class="code-key">final</tspan> focus = [</text>
+      <text x="48" y="122" class="code-deco"><tspan class="code-acc">'Flutter'</tspan>, <tspan class="code-acc">'Automation'</tspan>,</text>
+      <text x="48" y="142" class="code-deco"><tspan class="code-acc">'Finance'</tspan>, <tspan class="code-acc">'Cloud &amp; SQL'</tspan></text>
+      <text x="32" y="160" class="code-deco">];</text>
+      <text x="18" y="176" class="code-deco">}</text>
+    </g>
+  </g>
+</svg>
